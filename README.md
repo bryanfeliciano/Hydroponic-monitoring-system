@@ -14,5 +14,5 @@ This private repository is intended for project collaborators.
 ## Project collaborators
 
 - [zkp-1](https://github.com/zkp-1) — Lead design and substantial system testing.
-- [Bryan Feliciano Vélez](https://github.com/bryanfeliciano) — Materials sourcing, system assembly, and testing.
+- [Bryan Feliciano Vélez](https://github.com/bryanfeliciano) — Materials sourcing, system assembly, troubleshooting and testing.
 
